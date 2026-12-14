@@ -1,5 +1,14 @@
 # Llama-V-JEPA-LM: Technical Report
 
+[![Papers with Code: SOTA on MVP](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=48843&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=48843)
+[![Papers with Code: SOTA on TOMATO](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=48842&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=48842)
+[![Papers with Code: SOTA on TempCompass (MCQ)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49315&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49315)
+[![Papers with Code: SOTA on TVBench](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49318&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49318)
+[![Papers with Code: SOTA on Vinoground (text score)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49319&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49319)
+[![Papers with Code: SOTA on Vinoground (video score)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49320&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49320)
+[![Papers with Code: #3 on MotionBench](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49317&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49317)
+[![Papers with Code: #4 on NExT-QA](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge.svg?eval=49316&live=1)](https://paperswithcode.co/api/v1/papers/2611.17831/leaderboard-badge-link?eval=49316)
+
 **Video-language models that read dynamics beyond static, text-aligned representations.**
 
 Llama-V-JEPA-LM joins a frozen **V-JEPA 2.1 world-model video encoder** to a language model (Qwen3 or Llama, 1B to 8B) and trains it in **one stage** with **counterfactual supervision**. The models read how a scene changes (direction, speed, order, camera motion, state) and lead every size class on eleven video benchmarks with **4.53M public training samples** and **32 visual tokens per frame**.
