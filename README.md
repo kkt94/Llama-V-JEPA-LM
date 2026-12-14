@@ -17,6 +17,8 @@ Paper: [arXiv:2611.17831](https://arxiv.org/abs/2611.17831) (covers the 1B–8B 
 Weights: [Llama-V-JEPA-LM collection on Hugging Face](https://huggingface.co/collections/kkt94/llama-v-jepa-lm-6af41fb2a548b444c6255d63)  
 Live demo: [Llama-V-JEPA-LM-Llama3.1-8B on Hugging Face Spaces](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-8b) (runs in the browser)
 
+**Update (2026-12):** fast inference for all seven models: batched Hugging Face inference with FlashAttention 2, and serving with **vLLM**, **SGLang** and **TokenSpeed**. See [`inference/`](inference/README.md).
+
 ---
 
 ## 1. Highlights
@@ -252,6 +254,17 @@ idx, scores = model.choose("my_video.mp4", "Which way does the ball roll?", ["to
 
 See each model card for installation, memory requirements, frame sampling, segment selection (`start_sec` / `end_sec`) and encoding a video once for several questions.
 
+**Fast inference.** [`inference/`](inference/README.md) runs the same models faster, with the same `chat` / `choose` behaviour:
+
+| Backend | Script |
+|---|---|
+| Hugging Face, batched, FlashAttention 2 | `inference/fast_hf.py` |
+| vLLM | `inference/vllm_run.py` |
+| SGLang | `inference/sglang_run.py` |
+| TokenSpeed | `inference/tokenspeed_run.py` (with the plugin in `inference/tokenspeed_plugin/`) |
+
+For the serving engines, `inference/export_llm.py` exports the language model in the standard Hugging Face format and `inference/make_embeds.py` computes the prompt embeddings (video encoder and bridge).
+
 **This repository.**
 
 | Path | Contents |
@@ -261,6 +274,7 @@ See each model card for installation, memory requirements, frame sampling, segme
 | `llama_vjepa_lm/configuration_jepa_llm.py` | the config class |
 | `llama_vjepa_lm/vjepa2_1_encoder.py` | inference-only V-JEPA 2.1 encoder, adapted from [facebookresearch/vjepa2](https://github.com/facebookresearch/vjepa2) (MIT, `LICENSE_VJEPA2`) |
 | `requirements.txt` | tested package versions |
+| [`inference/`](inference/README.md) | fast inference: batched Hugging Face with FlashAttention 2, vLLM, SGLang and TokenSpeed |
 | [`training/`](training/README.md) | training, evaluation and data code: the model, the one-stage trainer, the evaluation harness for our models and the open baselines, download and preprocessing scripts, and the generators of every training source, including the counterfactual constructions |
 
 The Hugging Face repositories load the same files through `trust_remote_code=True`. One code version serves all seven models: the encoder size, bridge width and language model are read from each model's config. [`training/README.md`](training/README.md) maps each released model to its config and walks through download, preprocessing, manifest building, training and evaluation; `training/DATA_PROVENANCE.tsv` lists the scripts that built each of the 175 training sources.
