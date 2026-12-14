@@ -297,7 +297,7 @@ Please also cite V-JEPA 2 / V-JEPA 2.1, and Qwen3 or Llama 3.
 
 ## Acknowledgements
 
-This work was supported by the Institute of Information & communications Technology Planning & Evaluation (IITP, AI Computing Support Project for R&D) grant funded by the Korea government (MSIT) (No. RS-2026-25505492, High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale).
+This work was supported by the Institute of Information & communications Technology Planning & Evaluation (IITP) grants funded by the Korea government (MSIT) (No. RS-2025-25422680, Development and Demonstration of Core Technologies for a Metacognitive Framework for AGI Emergence; No. RS-2026-25505492, AI Computing Support Project for R&D, High-Performance Research AI Computing Infrastructure Support at the 2 PFLOPS Scale).
 
 ## Authors
 
