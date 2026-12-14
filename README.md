@@ -279,6 +279,8 @@ For the serving engines, `inference/export_llm.py` exports the language model in
 
 The Hugging Face repositories load the same files through `trust_remote_code=True`. One code version serves all seven models: the encoder size, bridge width and language model are read from each model's config. [`training/README.md`](training/README.md) maps each released model to its config and walks through download, preprocessing, manifest building, training and evaluation; `training/DATA_PROVENANCE.tsv` lists the scripts that built each of the 175 training sources.
 
+**Contributing.** Pull requests and issues are welcome; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## 8. Scope and limitations
 
 - **Single images and text in frames.** V-JEPA 2.1 is trained only on video, to predict masked spatiotemporal regions in latent space. It is never trained to align with text or to read it. Text recognition (OCR, documents, charts, slides) and single-image question answering are therefore outside what the encoder was built for, and they are not the target of this work. These models are built for how scenes change over time. For text-heavy or single-image tasks, an image–text encoder is the natural choice.
