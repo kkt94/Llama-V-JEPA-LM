@@ -15,7 +15,7 @@ Llama-V-JEPA-LM joins a frozen **V-JEPA 2.1 world-model video encoder** to a lan
 
 Paper: [arXiv:2611.17831](https://arxiv.org/abs/2611.17831) (covers the 1B–8B models; the 30B model is documented in this report and on its model card)  
 Weights: [Llama-V-JEPA-LM collection on Hugging Face](https://huggingface.co/collections/kkt94/llama-v-jepa-lm-6af41fb2a548b444c6255d63)  
-Live demo: [Llama-V-JEPA-LM-Llama3.1-8B on Hugging Face Spaces](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-8b) (runs in the browser)
+Live demos on Hugging Face Spaces (run in the browser): [Llama3.1-8B](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-8b) · [Qwen3-4B](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-qwen3-4b) · [Qwen3-30B-A3B](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-qwen3-30b-a3b)
 
 **Update (2026-12):** fast inference for all seven models: batched Hugging Face inference with FlashAttention 2, and serving with **vLLM**, **SGLang** and **TokenSpeed**. See [`inference/`](inference/README.md).
 
