@@ -1,4 +1,4 @@
-# (10-30) mx2b_Q (EVAL, no-think template): 2B from the start on the new mix (base 0.6955 [17 manifests with the brevity instruction], v20 lcap 0.0045, full answers 0.15 [63242 rows], CoT A 0.09 [119365] B 0.02 [7725] C 0.04 [88489]), dual template, spectral alpha 1.0; 14 GPUs x 12 x 27382 steps = nxs14_Q's rows (logs/zz_make_mix2b_cfg.py)
+# (10-30) mx2b_Q (EVAL, no-think template): 2B from the start on the new mix (base 0.6955 [17 manifests with the brevity instruction], v20 lcap 0.0045, full answers 0.15 [63242 rows], CoT A 0.09 [119365] B 0.02 [7725] C 0.04 [88489]), dual template, alpha 0, dynamics none; 14 GPUs x 12 x 27382 steps = nxs14_Q's rows (logs/zz_make_mix2b_cfg.py)
 data:
   augment:
     jitter: 1.0
@@ -835,7 +835,7 @@ data:
     weight: 0.001497
   workers: 8
 loss:
-  lambda_dyn: 0.3
+  lambda_dyn: 0.0
   lambda_state: 0.0
   margin_unit: sum
   seg_norm: 1.184202
@@ -848,17 +848,10 @@ loss:
 model:
   bridge_hidden: 2048
   chat_template: /data/llama_vjepa_lm/training/configs/templates/qwen3_nothink.jinja
-  dyncon:
-    dim: 512
-    heads: 8
-    layer: final
-    mode: rec2
-    pyramid: true
-    target: orig
   llm: /data/llama_vjepa_lm/models/Qwen3-1.7B
   llm_compile: true
   spectral:
-    alpha: 1.0
+    alpha: 0.0
     k: 1024
     mode: mlp
     stats: /data/llama_vjepa_lm/runs/whiten_vitl_dist/vitg1b_vitl_dist.pt
