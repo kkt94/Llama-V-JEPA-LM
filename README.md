@@ -13,7 +13,7 @@
 
 Llama-V-JEPA-LM joins a frozen **V-JEPA 2.1 world-model video encoder** to a language model (Qwen3 or Llama, 1B to 30B) and trains it in **one stage** with **counterfactual supervision**. The models read how a scene changes (direction, speed, order, camera motion, state) and lead every size class on eleven video benchmarks with **4.53M public training samples** and **32 visual tokens per frame**.
 
-Paper: [arXiv:2611.17831](https://arxiv.org/abs/2611.17831) (covers the 1B–8B models; the 30B model is documented in this report and on its model card)  
+Paper: [arXiv:2611.17831](https://arxiv.org/abs/2611.17831), DOI: [10.48550/arXiv.2611.17831](https://doi.org/10.48550/arXiv.2611.17831) (covers the 1B–8B models; the 30B model is documented in this report and on its model card)  
 Weights: [Llama-V-JEPA-LM collection on Hugging Face](https://huggingface.co/collections/kkt94/llama-v-jepa-lm-6af41fb2a548b444c6255d63)  
 Live demo: [Llama-V-JEPA-LM-Llama3.1-8B on Hugging Face Spaces](https://huggingface.co/spaces/kkt94/llama-v-jepa-lm-8b) (runs in the browser)
 
@@ -305,6 +305,7 @@ The Hugging Face repositories load the same files through `trust_remote_code=Tru
   eprint        = {2611.17831},
   archivePrefix = {arXiv},
   primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2611.17831},
   url           = {https://arxiv.org/abs/2611.17831}
 }
 ```
