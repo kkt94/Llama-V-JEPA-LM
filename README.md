@@ -291,7 +291,7 @@ The Hugging Face repositories load the same files through `trust_remote_code=Tru
 - **Language-model weights:** they follow the base model's licence (Apache-2.0 for Qwen3, the Llama 3.x Community License for Llama).
 - **Video encoder:** the encoder is the unchanged V-JEPA 2.1 checkpoint (MIT).
 - **Bridge weights and model code:** Apache-2.0.
-- **Training data:** the training datasets remain under their own terms, and several restrict commercial use. We release the weights for research and non-commercial use.
+- **Training data:** the training datasets remain under their own terms, and several restrict commercial use. The weights were built for research. This note adds no restriction to the licences above, but anyone considering commercial use should check the terms of the training data first.
 
 **Naming.** Every model name begins with "Llama" because the training data include the FGQA split of PLM-Video-Human. That split is an output of Llama 3.2, and the Llama 3.2 Community License requires that prefix.
 
